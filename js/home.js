@@ -1,5 +1,3 @@
-import { openModal, showToast } from './cart.js';
-
 /**
  * Maneja el envío del formulario de captura de leads.
  * @param {Event} event 

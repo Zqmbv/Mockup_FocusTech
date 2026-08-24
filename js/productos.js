@@ -8,7 +8,7 @@ export const productsDatabase = [
         price: 699.00, 
         tag: "POPULAR", 
         stock: 18,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_ZVE10.png",
+        img: "./img/Catalog/Sony_ZVE10.png",
         description: "La cámara ideal para vloggers y creadores de contenido que se inician. Sensor APS-C de 24.2 MP, video 4K sin recortes y pantalla táctil abatible.",
         specs: ["Categoría: Principiantes", "Sensor APS-C de 24.2 megapíxeles", "Pantalla táctil abatible 180°", "Enfoque automático híbrido rápido"]
     },
@@ -19,7 +19,7 @@ export const productsDatabase = [
         price: 599.00, 
         tag: "", 
         stock: 13,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_A6100.png",
+        img: "./img/Catalog/Sony_A6100.png",
         description: "Perfecta para aficionados a la fotografía de viajes y retratos cotidianos. Enfoque automático al ojo en tiempo real ultrarrápido.",
         specs: ["Categoría: Principiantes", "Enfoque automático al ojo en tiempo real", "Video 4K interno", "Sensor CMOS Exmor de 24.2 MP"]
     },
@@ -30,7 +30,7 @@ export const productsDatabase = [
         price: 579.00, 
         tag: "NUEVO", 
         stock: 21,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_R50.png",
+        img: "./img/Catalog/Canon_R50.png",
         description: "Cámara compacta de lentes intercambiables con manejo intuitivo. Excelente para creadores de contenido híbridos.",
         specs: ["Categoría: Principiantes", "Sensor APS-C de 24.2 MP", "Video 4K a 30fps sobremuestreado", "Detección automática de sujetos"]
     },
@@ -41,7 +41,7 @@ export const productsDatabase = [
         price: 479.00, 
         tag: "SALE", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_R100.png",
+        img: "./img/Catalog/Canon_R100.png",
         description: "La opción de entrada más económica del sistema EOS R de Canon. Compacta, ligera y fácil de transportar.",
         specs: ["Categoría: Principiantes", "Sensor CMOS de 24.1 megapíxeles", "Modo ráfaga de hasta 6.5 fps", "Conectividad Wi-Fi y Bluetooth"]
     },
@@ -52,7 +52,7 @@ export const productsDatabase = [
         price: 849.00, 
         tag: "NUEVO", 
         stock: 16,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_Z50II.png",
+        img: "./img/Catalog/Nikon_Z50II.png",
         description: "La evolución de la cámara sin espejo compacta de Nikon. Increíble rendimiento con poca luz y ergonomía sobresaliente.",
         specs: ["Procesador de imagen EXPEED 7", "Video 4K UHD sin recorte", "Enfoque inteligente de sujetos"]
     },
@@ -63,7 +63,7 @@ export const productsDatabase = [
         price: 449.00, 
         tag: "", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_D3500.png",
+        img: "./img/Catalog/Nikon_D3500.png",
         description: "La legendaria cámara réflex para estudiantes. Autonomía de batería sin rival y una curva de aprendizaje sumamente didáctica.",
         specs: ["Sensor DX de 24.2 MP sin filtro OLPF", "Hasta 1550 disparos por carga", "Modo guía para principiantes incorporado"]
     },
@@ -74,7 +74,7 @@ export const productsDatabase = [
         price: 799.00, 
         tag: "NUEVO", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_XM5.png",
+        img: "./img/Catalog/Fujifilm_XM5.png",
         description: "Cámara ultraligera con un exquisito diseño retro. Incorpora las famosas simulaciones de película analógica de Fujifilm.",
         specs: ["Sensor X-Trans CMOS 4", "Dial dedicado de simulación de película", "Cuerpo compacto estilo telémetro"]
     },
@@ -87,7 +87,7 @@ export const productsDatabase = [
         price: 749.00, 
         tag: "POPULAR", 
         stock: 19,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_A6400.png",
+        img: "./img/Catalog/Sony_A6400.png",
         description: "La cámara de referencia para fotógrafos aficionados avanzados. Construcción de aleación de magnesio y sellado parcial.",
         specs: ["Enfoque en 0.02 segundos", "Pantalla LCD inclinable 180°", "Excelente rendimiento ISO"]
     },
@@ -98,7 +98,7 @@ export const productsDatabase = [
         price: 879.00, 
         tag: "", 
         stock: 11,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_R10.png",
+        img: "./img/Catalog/Canon_R10.png",
         description: "Un demonio de la velocidad para fotógrafos de acción y naturaleza en formato recortado APS-C.",
         specs: ["Ráfaga mecánica de hasta 15 fps", "Video 4K UHD a 60p", "AF Dual Pixel CMOS II avanzado"]
     },
@@ -109,7 +109,7 @@ export const productsDatabase = [
         price: 1199.00, 
         tag: "NUEVO", 
         stock: 15,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_Z5II.png",
+        img: "./img/Catalog/Nikon_Z5II.png",
         description: "La puerta de entrada ideal al formato Full Frame. Estabilización en el cuerpo y doble ranura para tarjetas.",
         specs: ["Sensor Full Frame de 24.3 MP", "Estabilización de imagen VR de 5 ejes", "Visor electrónico ultranítido"]
     },
@@ -120,7 +120,7 @@ export const productsDatabase = [
         price: 1299.00, 
         tag: "NUEVO", 
         stock: 13,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_XS20.png",
+        img: "./img/Catalog/Fujifilm_XS20.png",
         description: "La híbrida perfecta con un gran agarre, batería de larga duración y estabilización integrada de hasta 7 pasos.",
         specs: ["Grabación de video interna en 6.2K", "Batería NP-W235 de alta duración", "Estabilización IBIS de 7 pasos"]
     },
@@ -131,7 +131,7 @@ export const productsDatabase = [
         price: 1399.00, 
         tag: "NUEVO", 
         stock: 10,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_XT50.png",
+        img: "./img/Catalog/Fujifilm_XT50.png",
         description: "La combinación perfecta de sensor de alta resolución (40 MP) y diales mecánicos tradicionales en un cuerpo compacto.",
         specs: ["Sensor X-Trans CMOS 5 HR de 40 MP", "Dial físico de simulación de película", "Procesamiento de IA para autoenfoque"]
     },
@@ -144,7 +144,7 @@ export const productsDatabase = [
         price: 1399.00, 
         tag: "POPULAR", 
         stock: 17,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_A6700.png",
+        img: "./img/Catalog/Sony_A6700.png",
         description: "La reina de la línea APS-C de Sony, equipada con chip dedicado de Inteligencia Actor para el autoenfoque.",
         specs: ["Sensor de 26 megapíxeles retroiluminado", "Procesador de IA dedicado para AF", "Video 4K a 120fps"]
     },
@@ -155,7 +155,7 @@ export const productsDatabase = [
         price: 3899.00, 
         tag: "POPULAR", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_FX3.png",
+        img: "./img/Catalog/Sony_FX3.png",
         description: "La cámara de cine de bolsillo aprobada por Netflix. Cuenta con ventilador activo integrado para grabaciones ilimitadas.",
         specs: ["Grabación de video en 4K 120p de 10 bits", "Ventilador de refrigeración integrado", "S-Cinetone para un look cinematográfico"]
     },
@@ -166,7 +166,7 @@ export const productsDatabase = [
         price: 2450.00, 
         tag: "SALE", 
         stock: 22,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_A7IV.png",
+        img: "./img/Catalog/Sony_A7IV.png",
         description: "La cámara mirrorless todoterreno por excelencia de fotógrafos de bodas y eventos comerciales.",
         specs: ["Sensor Full-Frame de 33 MP", "Grabación 4K a 60p de 10 bits", "Estabilización de imagen de 5 ejes"]
     },
@@ -177,7 +177,7 @@ export const productsDatabase = [
         price: 1499.00, 
         tag: "POPULAR", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_R8.png",
+        img: "./img/Catalog/Canon_R8.png",
         description: "La cámara Full-Frame profesional más ligera y accesible, con un rendimiento de enfoque asombroso.",
         specs: ["Sensor Full-Frame de 24.2 MP", "Video 4K 60p sin recorte", "AF inteligente con detección de personas"]
     },
@@ -188,7 +188,7 @@ export const productsDatabase = [
         price: 4299.00, 
         tag: "NUEVO", 
         stock: 11,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_R5MKII.png",
+        img: "./img/Catalog/Canon_R5MKII.png",
         description: "La bestia de resolución y velocidad de Canon. Sensor apilado retroiluminado y enfoque controlado por el ojo del fotógrafo.",
         specs: ["Sensor Full-Frame de 45 MP", "Video interno RAW de 8K a 60p", "Enfoque controlado por el movimiento del ojo"]
     },
@@ -199,7 +199,7 @@ export const productsDatabase = [
         price: 2299.00, 
         tag: "", 
         stock: 18,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_R6MKII.png",
+        img: "./img/Catalog/Canon_R6MKII.png",
         description: "La cámara de bodas e híbrida comercial definitiva para Canonistas, equilibrada y sumamente veloz.",
         specs: ["Ráfaga electrónica de hasta 40 fps", "Video 4K 60p sin límite de tiempo", "Estabilización IBIS de hasta 8 pasos"]
     },
@@ -210,7 +210,7 @@ export const productsDatabase = [
         price: 2499.00, 
         tag: "NUEVO", 
         stock: 15,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_Z6III.png",
+        img: "./img/Catalog/Nikon_Z6III.png",
         description: "Primer sensor parcialmente apilado del mercado, ofreciendo un visor ultra brillante y enfoque instantáneo.",
         specs: ["Sensor parcialmente apilado de 24.5 MP", "Video interno RAW de 6K", "Visor HDR ultra brillante de 4000 nits"]
     },
@@ -221,7 +221,7 @@ export const productsDatabase = [
         price: 3799.00, 
         tag: "POPULAR", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_Z8.png",
+        img: "./img/Catalog/Nikon_Z8.png",
         description: "La cámara híbrida profesional definitiva del sistema Z. Sin obturador mecánico para ráfagas silenciosas.",
         specs: ["Sensor apilado de 45.7 megapíxeles", "Video interno 8.3K N-RAW a 60p", "Detección inteligente de 9 sujetos en escena"]
     },
@@ -232,7 +232,7 @@ export const productsDatabase = [
         price: 1699.00, 
         tag: "POPULAR", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_XT5.png",
+        img: "./img/Catalog/Fujifilm_XT5.png",
         description: "Cámara centrada en la fotografía pura con un imponente sensor de 40.2 megapíxeles y controles mecánicos de antaño.",
         specs: ["Sensor X-Trans CMOS 5 HR de 40.2 MP", "Simulaciones de película analógica", "Pantalla inclinable en tres direcciones"]
     },
@@ -243,7 +243,7 @@ export const productsDatabase = [
         price: 1999.00, 
         tag: "", 
         stock: 10,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_XH2.png",
+        img: "./img/Catalog/Fujifilm_XH2.png",
         description: "El buque insignia híbrido de Fujifilm optimizado para flujos de trabajo de alta resolución y video profesional.",
         specs: ["Video nativo interno en 8K a 30fps", "Soporte ProRes integrado", "Sensor APS-C de 40 megapíxeles"]
     },
@@ -256,7 +256,7 @@ export const productsDatabase = [
         price: 499.00, 
         tag: "POPULAR", 
         stock: 18,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_11mm_f1_8.png",
+        img: "./img/Catalog/Sony_11mm_f1_8.png",
         description: "El rey del vlogging. Un lente ultra gran angular, sumamente ligero y con una apertura muy luminosa.",
         specs: ["Para sensores APS-C de Sony", "Apertura máxima brillante f/1.8", "Doble motor lineal para enfoque silencioso"]
     },
@@ -267,7 +267,7 @@ export const productsDatabase = [
         price: 349.00, 
         tag: "", 
         stock: 13,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_35mm_1_8.png",
+        img: "./img/Catalog/Sony_35mm_1_8.png",
         description: "El equivalente al lente normal para viajar. Compacto, nítido y dotado de estabilizador de imagen integrado.",
         specs: ["Estabilización óptica de imagen OSS", "Ideal para fotografía de viajes y retratos", "Distancia focal equivalente de 52.5mm"]
     },
@@ -278,7 +278,7 @@ export const productsDatabase = [
         price: 1099.00, 
         tag: "", 
         stock: 15,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_24-105mm_4.png",
+        img: "./img/Catalog/Sony_24-105mm_4.png",
         description: "El lente todo-terreno definitivo para la Sony a7 IV. Rango focal versátil que cubre desde paisajes a retratos.",
         specs: ["Línea profesional G de Sony", "Apertura constante f/4", "Estabilización óptica Optical SteadyShot"]
     },
@@ -289,7 +289,7 @@ export const productsDatabase = [
         price: 2299.00, 
         tag: "POPULAR", 
         stock: 13,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_24-70mm_2.8.png",
+        img: "./img/Catalog/Sony_24-70mm_2.8.png",
         description: "El lente profesional indispensable de eventos y bodas. Nitidez extrema, cuerpo liviano y enfoque instantáneo.",
         specs: ["Gama insignia G Master II", "Enfoque de motor XD lineal cuádruple", "Anillo de apertura física desactivable"]
     },
@@ -300,7 +300,7 @@ export const productsDatabase = [
         price: 2799.00, 
         tag: "", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_70-200mm_2.8.png",
+        img: "./img/Catalog/Sony_70-200mm_2.8.png",
         description: "El teleobjetivo estándar para prensa, deportes de acción y retratos comerciales premium de alta calidad.",
         specs: ["Distancia focal de 70-200mm f/2.8", "Doble grupo de enfoque flotante lineal XD", "Reducción dramática de peso"]
     },
@@ -313,7 +313,7 @@ export const productsDatabase = [
         price: 195.00, 
         tag: "NUEVO", 
         stock: 24,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_50mm.webp",
+        img: "./img/Catalog/Canon_50mm.webp",
         description: "El lente más vendido de Canon por ser el más accesible y ofrecer retratos espectaculares por una fracción del costo habitual.",
         specs: ["Montura nativa Canon RF", "Motor de enfoque paso a paso STM", "Anillo de control configurable"]
     },
@@ -324,7 +324,7 @@ export const productsDatabase = [
         price: 149.00, 
         tag: "SALE", 
         stock: 10,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_18-45mm.png",
+        img: "./img/Catalog/Canon_18-45mm.png",
         description: "El lente zoom básico de inicio para mantener el peso y el presupuesto de tu equipo al mínimo absoluto.",
         specs: ["Diseño ultra compacto retráctil", "Estabilizador óptico de 4 pasos integrado", "Ideal para viajes e iniciación"]
     },
@@ -335,7 +335,7 @@ export const productsDatabase = [
         price: 479.00, 
         tag: "", 
         stock: 16,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_35mm.png",
+        img: "./img/Catalog/Canon_35mm.png",
         description: "Excelente para fotografía callejera, video vloggers y macrofotografía de producto.",
         specs: ["Ampliación macro real de 1:2", "Estabilización de imagen híbrida", "Excelente rendimiento en baja luz"]
     },
@@ -346,7 +346,7 @@ export const productsDatabase = [
         price: 1299.00, 
         tag: "POPULAR", 
         stock: 15,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_24-105mm.png",
+        img: "./img/Catalog/Canon_24-105mm.png",
         description: "La puerta de entrada a la mítica serie L profesional con anillo rojo. Fiable en cualquier situación.",
         specs: ["Perteneciente a la línea profesional L", "Apertura constante f/4", "Sellado avanzado contra la intemperie"]
     },
@@ -357,7 +357,7 @@ export const productsDatabase = [
         price: 2399.00, 
         tag: "", 
         stock: 13,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_24-70mm.png",
+        img: "./img/Catalog/Canon_24-70mm.png",
         description: "El caballo de batalla indispensable para el fotógrafo comercial serio que trabaja en prensa y bodas.",
         specs: ["Apertura máxima de f/2.8", "Estabilizador de imagen de hasta 5 pasos", "Revestimiento de flúor contra suciedad"]
     },
@@ -368,7 +368,7 @@ export const productsDatabase = [
         price: 2799.00, 
         tag: "POPULAR", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Canon_85mm.png",
+        img: "./img/Catalog/Canon_85mm.png",
         description: "El rey indiscutible de los retratos a nivel mundial, ofreciendo una nitidez brutal y un desenfoque cremoso.",
         specs: ["Apertura récord de f/1.2", "Óptica de espectro azul (BR)", "Calidad soberbia desde máxima apertura"]
     },
@@ -381,7 +381,7 @@ export const productsDatabase = [
         price: 219.00, 
         tag: "", 
         stock: 19,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_50mm.png",
+        img: "./img/Catalog/Nikon_50mm.png",
         description: "El legendario lente de retratos que todo estudiante con cámara réflex DSLR busca para dar el salto de calidad.",
         specs: ["Para cámaras Réflex montura F", "Óptica nítida y ligera de 50mm", "Perfecto para retratos de personas"]
     },
@@ -392,7 +392,7 @@ export const productsDatabase = [
         price: 299.00, 
         tag: "", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_16-50mm.png",
+        img: "./img/Catalog/Nikon_16-50mm.png",
         description: "Lente zoom tipo pancake extremadamente plano, ideal para llevar tu cámara Z50 II a cualquier viaje.",
         specs: ["Lente estilo pancake ultra plano", "Estabilización por reducción de vibración (VR)", "Diseño retráctil muy ligero"]
     },
@@ -403,7 +403,7 @@ export const productsDatabase = [
         price: 299.00, 
         tag: "POPULAR", 
         stock: 17,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_40mm.png",
+        img: "./img/Catalog/Nikon_40mm.png",
         description: "Lente compacto con estética retro y bokeh sumamente artístico. Gran definición en un tamaño de bolsillo.",
         specs: ["Apertura rápida f/2", "Diseño compacto resistente a salpicaduras", "Perfecto para fotografía urbana"]
     },
@@ -414,7 +414,7 @@ export const productsDatabase = [
         price: 999.00, 
         tag: "", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_24-70mm.png",
+        img: "./img/Catalog/Nikon_24-70mm.png",
         description: "Lente perteneciente a la 'Línea S' premium de Nikon. Ofrece una nitidez increíble en un cuerpo compacto.",
         specs: ["Perteneciente a la prestigiosa Línea S", "Apertura constante f/4", "Revestimiento de nanocristal"]
     },
@@ -425,7 +425,7 @@ export const productsDatabase = [
         price: 1099.00, 
         tag: "POPULAR", 
         stock: 16,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikon_24-120mm.png",
+        img: "./img/Catalog/Nikon_24-120mm.png",
         description: "El lente favorito de fotógrafos de eventos y paisajistas por su versatilidad inigualable y nitidez excepcional.",
         specs: ["Rango focal ampliado versátil", "Relación de reproducción de 0.39x", "Enfoque rápido por motores duales"]
     },
@@ -436,7 +436,7 @@ export const productsDatabase = [
         price: 2599.00, 
         tag: "POPULAR", 
         stock: 11,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Nikkon_70-200mm.png",
+        img: "./img/Catalog/Nikkon_70-200mm.png",
         description: "El teleobjetivo profesional imprescindible de Nikon para trabajar sin esfuerzo en condiciones adversas de iluminación.",
         specs: ["Apertura constante f/2.8", "Panel de información OLED integrado", "Estabilización VR de alto rendimiento"]
     },
@@ -449,7 +449,7 @@ export const productsDatabase = [
         price: 399.00, 
         tag: "", 
         stock: 15,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_27mm.png",
+        img: "./img/Catalog/Fujifilm_27mm.png",
         description: "Lente ultraplano tipo pancake. Convierte a cualquier cámara Fuji en una compacta de bolsillo para fotografía callejera.",
         specs: ["Grosor de solo 23 mm", "Anillo de control de apertura física", "Sellado contra el clima"]
     },
@@ -460,7 +460,7 @@ export const productsDatabase = [
         price: 399.00, 
         tag: "", 
         stock: 10,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_35mm.png",
+        img: "./img/Catalog/Fujifilm_35mm.png",
         description: "Lente de distancia normal muy nítido y rápido, sellado para soportar climas adversos en exteriores.",
         specs: ["Equivalente a 53mm en Full Frame", "Enfoque ultra veloz en 0.08s", "Diseño compacto y elegante de metal"]
     },
@@ -471,7 +471,7 @@ export const productsDatabase = [
         price: 799.00, 
         tag: "", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_16-80mm.png",
+        img: "./img/Catalog/Fujifilm_16-80mm.png",
         description: "El todo-terreno para viajes por excelencia en Fuji. Rango muy versátil acompañado de gran estabilización.",
         specs: ["Estabilización óptica de 6 pasos", "Rango zoom equivalente a 24-122mm", "Apertura constante f/4"]
     },
@@ -482,7 +482,7 @@ export const productsDatabase = [
         price: 1199.00, 
         tag: "NUEVO", 
         stock: 13,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_16-55mm.png",
+        img: "./img/Catalog/Fujifilm_16-55mm.png",
         description: "La nueva generación del zoom estándar profesional de Fuji. Mucho más ligero y optimizado para sensores de 40 megapíxeles.",
         specs: ["Más ligero y compacto que la V1", "Apertura f/2.8 constante", "Motor lineal de enfoque silencioso"]
     },
@@ -493,7 +493,7 @@ export const productsDatabase = [
         price: 999.00, 
         tag: "POPULAR", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Fujifilm_56mm.png",
+        img: "./img/Catalog/Fujifilm_56mm.png",
         description: "La óptica de retratos por excelencia en Fuji. Destaca por su desenfoque (bokeh) sumamente artístico y nitidez brutal.",
         specs: ["Apertura extrema f/1.2", "Fórmula óptica avanzada resistente al clima", "Desenfoque artístico de 11 láminas"]
     },
@@ -506,7 +506,7 @@ export const productsDatabase = [
         price: 1099.00, 
         tag: "POPULAR", 
         stock: 17,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sigma_24-70mm.png",
+        img: "./img/Catalog/Sigma_24-70mm.png",
         description: "La alternativa profesional número uno a los lentes nativos. Nitidez extrema a un precio muy competitivo.",
         specs: ["Línea prestigiosa Sigma Art", "Disponible para Sony E y Nikon Z", "Apertura constante de f/2.8"]
     },
@@ -517,7 +517,7 @@ export const productsDatabase = [
         price: 549.00, 
         tag: "NUEVO", 
         stock: 15,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sigma_18-50mm.png",
+        img: "./img/Catalog/Sigma_18-50mm.png",
         description: "Zoom f/2.8 ultra compacto y liviano, ideal para mejorar instantáneamente el lente básico de kit.",
         specs: ["Solo pesa 290 gramos", "Para sensores APS-C", "Distancia de enfoque de solo 12cm"]
     },
@@ -528,7 +528,7 @@ export const productsDatabase = [
         price: 399.00, 
         tag: "POPULAR", 
         stock: 18,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sigma_16mm.png",
+        img: "./img/Catalog/Sigma_16mm.png",
         description: "El favorito de streamers, youtubers y vloggers por su imponente ángulo de visión y gran luminosidad.",
         specs: ["Apertura extrema f/1.4", "Ángulo amplio ideal para interiores", "Enfoque rápido para video"]
     },
@@ -539,7 +539,7 @@ export const productsDatabase = [
         price: 329.00, 
         tag: "", 
         stock: 13,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sigma_30mm.png",
+        img: "./img/Catalog/Sigma_30mm.png",
         description: "Perspectiva clásica y natural similar a la del ojo humano. Excelente para fotografía de calle o documental.",
         specs: ["Apertura brillante f/1.4", "Cuerpo sumamente compacto", "Excelente bokeh y nitidez a f/1.4"]
     },
@@ -550,7 +550,7 @@ export const productsDatabase = [
         price: 429.00, 
         tag: "",
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sigma_56mm.png",
+        img: "./img/Catalog/Sigma_56mm.png",
         description: "Teleobjetivo corto para retratos, famoso por su nitidez sobresaliente y precio accesible en formato APS-C.",
         specs: ["Lente de retrato económico", "Apertura f/1.4 de alta luminosidad", "Compatible con AF de seguimiento ocular"]
     },
@@ -563,7 +563,7 @@ export const productsDatabase = [
         price: 799.00, 
         tag: "", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Tamron_28-70mm.png",
+        img: "./img/Catalog/Tamron_28-70mm.png",
         description: "Gran angular ultra compacto con enfoque interno rápido, ideal para su uso en estabilizadores gimbal.",
         specs: ["Excelente para video en gimbals", "Apertura constante f/2.8", "Disponible para Sony E y Nikon Z"]
     },
@@ -574,7 +574,7 @@ export const productsDatabase = [
         price: 1299.00, 
         tag: "NUEVO", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Tamron_70-180mm.png",
+        img: "./img/Catalog/Tamron_70-180mm.png",
         description: "Teleobjetivo profesional estabilizado, un 40% más ligero y compacto que los lentes tradicionales 70-200mm.",
         specs: ["Estabilizador de imagen VC integrado", "Tamaño extremadamente recortado", "Nitidez soberbia de borde a borde"]
     },
@@ -585,7 +585,7 @@ export const productsDatabase = [
         price: 699.00, 
         tag: "", 
         stock: 11,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Tamron_17-70mm.png",
+        img: "./img/Catalog/Tamron_17-70mm.png",
         description: "El zoom todoterreno de gran apertura con estabilizador para cámaras APS-C de Sony y Fujifilm.",
         specs: ["Estabilizador óptico VC integrado", "Apertura f/2.8 constante", "Rango focal ideal para video y bodas"]
     },
@@ -598,7 +598,7 @@ export const productsDatabase = [
         price: 85.00, 
         tag: "", 
         stock: 25,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Godox_TT350.png",
+        img: "./img/Catalog/Godox_TT350.png",
         description: "Flash de mano de tamaño mini, sumamente ligero. Perfecto para cámaras sin espejo compactas y principiantes.",
         specs: ["Alimentado por 2 baterías AA", "Sincronización de alta velocidad HSS", "Soporte TTL completo para todas las marcas"]
     },
@@ -609,7 +609,7 @@ export const productsDatabase = [
         price: 220.00, 
         tag: "SALE", 
         stock: 16,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Godox_V860III.png",
+        img: "./img/Catalog/Godox_V860III.png",
         description: "El flash estándar para eventos profesionales y bodas. Batería de litio que recicla en tiempo récord de 1.5s.",
         specs: ["Batería de litio de gran autonomía", "Luz de modelado LED integrada", "Cambio rápido manual/TTL físico"]
     },
@@ -620,7 +620,7 @@ export const productsDatabase = [
         price: 259.00, 
         tag: "POPULAR", 
         stock: 10,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Godox_V1S.png",
+        img: "./img/Catalog/Godox_V1S.png",
         description: "Flash premium con cabezal redondo magnético, que brinda un degradado de luz mucho más suave y natural.",
         specs: ["Cabezal de rebote redondo magnético", "Puerto para accesorios AK-R1", "Batería de litio de alta capacidad"]
     },
@@ -631,7 +631,7 @@ export const productsDatabase = [
         price: 349.00, 
         tag: "POPULAR", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Godox_AD200Pro.png",
+        img: "./img/Catalog/Godox_AD200Pro.png",
         description: "Flash autónomo con el triple de potencia que uno convencional. El preferido para sesiones de retrato en exteriores.",
         specs: ["Potencia de 200W/s", "Cabezales intercambiables", "Batería de litio de larga duración"]
     },
@@ -642,7 +642,7 @@ export const productsDatabase = [
         price: 649.00, 
         tag: "", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Godox_AD400Pro.png",
+        img: "./img/Catalog/Godox_AD400Pro.png",
         description: "Flash de estudio portátil de alta potencia, ideal para fotografía de moda comercial y dominar la luz del sol.",
         specs: ["Potencia contundente de 400W/s", "Sincronización HSS hasta 1/8000s", "Sistema inalámbrico Godox X"]
     },
@@ -653,7 +653,7 @@ export const productsDatabase = [
         price: 89.00, 
         tag: "NUEVO", 
         stock: 18,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Godox_X3.png",
+        img: "./img/Catalog/Godox_X3.png",
         description: "El transmisor de flash táctil más pequeño y avanzado. Pantalla OLED a color y batería recargable por USB-C.",
         specs: ["Pantalla táctil OLED de última generación", "Batería de litio recargable", "Diseño minimalista ultracompacto"]
     },
@@ -666,7 +666,7 @@ export const productsDatabase = [
         price: 339.00, 
         tag: "", 
         stock: 15,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/DJI_Mini2SE.png",
+        img: "./img/Catalog/DJI_Mini2SE.png",
         description: "El dron de iniciación por excelencia. Pesa menos de 249 gramos, evitando complicaciones de registro en la mayoría de países.",
         specs: ["Peso de menos de 249g", "Grabación fluida a 2.7K", "Hasta 31 minutos de tiempo de vuelo"]
     },
@@ -677,7 +677,7 @@ export const productsDatabase = [
         price: 1100.00, 
         tag: "NUEVO", 
         stock: 12,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/DJI_Mini4ProFlyMore.png",
+        img: "./img/Catalog/DJI_Mini4ProFlyMore.png",
         description: "Dron profesional ultraportátil con detección omnidireccional de obstáculos y video vertical nativo para redes.",
         specs: ["Sensores de obstáculos omnidireccionales", "Grabación en 4K 60p HDR nativo vertical", "Vuelo extendido de hasta 34 min"]
     },
@@ -688,7 +688,7 @@ export const productsDatabase = [
         price: 1099.00, 
         tag: "NUEVO", 
         stock: 10,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/DJI_Air3S.png",
+        img: "./img/Catalog/DJI_Air3S.png",
         description: "La herramienta perfecta para creadores de contenido avanzados. Doble cámara para retratos y paisajes espectaculares.",
         specs: ["Doble cámara (Angular 1\" + Teleobjetivo 3x)", "Transmisión de largo alcance", "Resistencia al viento de nivel 6"]
     },
@@ -699,7 +699,7 @@ export const productsDatabase = [
         price: 2199.00, 
         tag: "POPULAR", 
         stock: 11,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/DJI_Mavic3Pro.png",
+        img: "./img/Catalog/DJI_Mavic3Pro.png",
         description: "Dron cinematográfico profesional con imponente triple cámara firmada por Hasselblad. El estándar de la industria.",
         specs: ["Tres cámaras integradas (Hasselblad + Zoom)", "Soporte de video Apple ProRes", "Hasta 43 minutos de tiempo de vuelo"]
     },
@@ -710,7 +710,7 @@ export const productsDatabase = [
         price: 489.00, 
         tag: "NUEVO", 
         stock: 14,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/DJI_Avata2.png",
+        img: "./img/Catalog/DJI_Avata2.png",
         description: "Dron cinematográfico estilo FPV (vista en primera persona). Manéjalo de forma inmersiva con gafas virtuales.",
         specs: ["Vuelo con Goggles 3 y Motion Controller", "Sensor de 1/1.3 pulgadas", "Protector de hélices integrado"]
     },
@@ -723,7 +723,7 @@ export const productsDatabase = [
         price: 259.00, 
         tag: "POPULAR", 
         stock: 16,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Mochila_Peak_Design_Everyday.png",
+        img: "./img/Catalog/Mochila_Peak_Design_Everyday.png",
         description: "La mochila premium definitiva para fotógrafos. Acceso lateral rápido y divisores internos configurables.",
         specs: ["Divisores FlexFold patentados", "Nailon impermeable ultrarresistente", "Fijación dedicada para trípodes"]
     },
@@ -734,7 +734,7 @@ export const productsDatabase = [
         price: 29.00, 
         tag: "", 
         stock: 22,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Estuche_Case_Logic_DCB-304.png",
+        img: "./img/Catalog/Estuche_Case_Logic_DCB-304.png",
         description: "Práctico estuche compacto tipo bandolera para cámaras reflex o sin espejo pequeñas con su lente básico.",
         specs: ["Compartimento separado para accesorios", "Pared de separación acolchada", "Correa ajustable para hombro"]
     },
@@ -745,7 +745,7 @@ export const productsDatabase = [
         price: 35.00, 
         tag: "POPULAR", 
         stock: 35,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/SanDisk_Extreme_Pro_128GB.png",
+        img: "./img/Catalog/SanDisk_Extreme_Pro_128GB.png",
         description: "Tarjeta de gran velocidad para ráfagas continuas de fotos de acción y grabación de video 4K UHD sin cortes.",
         specs: ["Velocidad de hasta 170 MB/s", "Clase de velocidad de video V30 / UHS-I", "A prueba de agua y golpes"]
     },
@@ -756,7 +756,7 @@ export const productsDatabase = [
         price: 199.00, 
         tag: "NUEVO", 
         stock: 20,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Sony_Tough_SF-G_Series_128GB.png",
+        img: "./img/Catalog/Sony_Tough_SF-G_Series_128GB.png",
         description: "La tarjeta SD profesional más rápida y resistente del mundo. Sumergible, a prueba de polvo y dobleces.",
         specs: ["Velocidad de escritura de 299 MB/s", "Estructura monolítica sumamente rígida", "Soporta caídas de hasta 5 metros"]
     },
@@ -767,7 +767,7 @@ export const productsDatabase = [
         price: 25.00, 
         tag: "", 
         stock: 10,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Kit_Limpieza_VSGO_Black_Snipe.png",
+        img: "./img/Catalog/Kit_Limpieza_VSGO_Black_Snipe.png",
         description: "Set esencial para mantener tus sensores y cristales totalmente libres de polvo sin riesgo de arañazos.",
         specs: ["Soplador de aire con filtro integrado", "Líquido especializado de secado rápido", "Paños de microfibra envasados al vacío"]
     },
@@ -778,7 +778,7 @@ export const productsDatabase = [
         price: 249.00, 
         tag: "", 
         stock: 3,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Adaptador_Sigma_MC-11.png",
+        img: "./img/Catalog/Adaptador_Sigma_MC-11.png",
         description: "Utiliza tus lentes reflex de montura Canon EF en tu cámara mirrorless de Sony manteniendo un AF excelente.",
         specs: ["Conversión electrónica integrada", "Mantiene estabilización e info EXIF", "Compatible con AF ocular nativo"]
     },
@@ -789,7 +789,7 @@ export const productsDatabase = [
         price: 99.00, 
         tag: "POPULAR", 
         stock: 0,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Adaptador_Canon_Mount_Adapter.png",
+        img: "./img/Catalog/Adaptador_Canon_Mount_Adapter.png",
         description: "Adaptador oficial para acoplar la enorme y económica gama de lentes reflex EF en los nuevos cuerpos EOS R sin pérdida.",
         specs: ["Adaptador oficial desarrollado por Canon", "Sellado total contra agua y polvo", "Cero latencia de comunicación o AF"]
     },
@@ -800,7 +800,7 @@ export const productsDatabase = [
         price: 149.00, 
         tag: "", 
         stock: 5,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Tripode_Manfrotto_Element_MII.png",
+        img: "./img/Catalog/Tripode_Manfrotto_Element_MII.png",
         description: "Trípode de aluminio ultra ligero y compacto, la elección más cómoda para fotógrafos excursionistas y de paisajes.",
         specs: ["Soporta una carga útil de hasta 8 kg", "Construido en aluminio ligero", "Cabezal de bola ajustable incorporado"]
     },
@@ -811,7 +811,7 @@ export const productsDatabase = [
         price: 349.00, 
         tag: "POPULAR", 
         stock: 3,
-        img: "https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/Tripode_Benro_Tortoise_Carbon_Fiber.png",
+        img: "./img/Catalog/Tripode_Benro_Tortoise_Carbon_Fiber.png",
         description: "Trípode profesional de fibra de carbono ultra estable y ligero sin columna central.",
         specs: ["Construcción en fibra de carbono de 9 capas", "Ultra estable y compacto", "Patas ajustables de 3 posiciones"]
     }

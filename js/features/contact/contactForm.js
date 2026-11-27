@@ -1,6 +1,13 @@
+/**
+ * Formulario de contacto de la página "Acerca de nosotros".
+ */
+
+import { showToast } from '../../ui/toast.js';
+import { openModal } from '../../ui/modal.js';
+
 function handleContactSubmit(event) {
     event.preventDefault();
-    
+
     const nameInput = document.getElementById('contact-name');
     const name = nameInput.value.trim();
     const email = document.getElementById('contact-email').value.trim();
@@ -18,11 +25,9 @@ function handleContactSubmit(event) {
         showToast("Por favor, rellena todos los campos obligatorios.");
         return;
     }
-    
+
     openModal('successModal');
     document.getElementById('contactForm').reset();
 }
 
-Object.assign(window, {
-    handleContactSubmit
-});
+export { handleContactSubmit };

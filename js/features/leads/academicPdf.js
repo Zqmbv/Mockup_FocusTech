@@ -1,34 +1,19 @@
 /**
- * Maneja el envío del formulario de captura de leads.
- * @param {Event} event 
+ * Generación dinámica de la guía PDF de fotografía.
+ * El contenido del PDF se mantiene literal para no alterar el archivo descargado.
  */
-export function handleLeadSubmit(event) {
-    event.preventDefault();
-    
-    const nameInput = document.getElementById('lead-name')?.value.trim();
-    const emailInput = document.getElementById('lead-email')?.value.trim();
-
-    if (!nameInput || !emailInput) {
-        showToast("Por favor complete todos los campos.");
-        return;
-    }
-
-    downloadAcademicPDF(nameInput);
-    openModal('modal-thankyou');
-    document.getElementById('leadForm')?.reset();
-}
 
 /**
  * Genera y descarga dinámicamente un archivo PDF de guía fotográfica.
- * @param {string} userName 
+ * @param {string} userName
  */
 export function downloadAcademicPDF(userName) {
     const cleanName = userName.replace(/[^\w\s]/gi, '');
     const pdfContent = `%PDF-1.4
-1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj
-2 0 obj <</Type /Pages /Kids [3 0 R] /Count 1>> endobj
-3 0 obj <</Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources <</Font <</F1 5 0 R>>>> >> endobj
-4 0 obj <</Length 380>> stream
+ 1 0 obj <</Type /Catalog /Pages 2 0 R>> endobj
+ 2 0 obj <</Type /Pages /Kids [3 0 R] /Count 1>> endobj
+ 3 0 obj <</Type /Page /Parent 2 0 R /MediaBox [0 0 595 842] /Contents 4 0 R /Resources <</Font <</F1 5 0 R>>>> >> endobj
+ 4 0 obj <</Length 380>> stream
 BT
 /F1 22 Tf
 50 780 Td
@@ -59,7 +44,7 @@ BT
 ET
 endstream
 endobj
-5 0 obj <</Type /Font /Subtype /Type1 /BaseFont /Helvetica>> endobj
+ 5 0 obj <</Type /Font /Subtype /Type1 /BaseFont /Helvetica>> endobj
 xref
 0 6
 0000000000 65535 f 
@@ -83,9 +68,3 @@ startxref
     document.body.removeChild(a);
     URL.revokeObjectURL(url);
 }
-
-// Exposición al objeto window para invocaciones inline desde el HTML
-Object.assign(window, {
-    handleLeadSubmit,
-    downloadAcademicPDF
-});

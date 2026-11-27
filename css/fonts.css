@@ -1,0 +1,33 @@
+/* ========================================================================
+   ICONOS: Material Symbols Outlined (subconjunto local)
+   ------------------------------------------------------------------------
+   Fuente generada a partir del woff2 variable oficial (mismos ejes FILL,
+   GRAD, opsz y wght) limitado a los 23 iconos usados por el sitio.
+   Renderiza idéntico al archivo completo de ~3.9 MB, pero pesa ~26 KB.
+   Licencia: Apache 2.0 (Material Symbols).
+   ======================================================================== */
+
+@font-face {
+    font-family: 'Material Symbols Outlined';
+    font-style: normal;
+    font-weight: 100 700;
+    font-display: block; /* Evita que se vea el nombre del icono antes de cargar */
+    src: url('../fonts/material-symbols-outlined.woff2') format('woff2');
+}
+
+/* Declaraciones idénticas a las que inyectaba Google Fonts */
+.material-symbols-outlined {
+    font-family: 'Material Symbols Outlined';
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-feature-settings: 'liga';
+    -webkit-font-smoothing: antialiased;
+}

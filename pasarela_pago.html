@@ -6,8 +6,9 @@
     <title>Pasarela de Pago - FocusTech</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="preload" href="./fonts/material-symbols-outlined.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="./css/fonts.css">
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:opsz,wght,FILL,GRAD@20..48,100..700,0..1,-50..200" />
     <link rel="stylesheet" href="css/pasarela_pago.css">
 
 </head>
@@ -71,25 +72,25 @@
             <div class="methods-grid">
                 <div class="method-btn active" onclick="setPaymentMethod('visa')" id="method-visa">
                     <div class="card-brands-wrapper">
-                        <img src="https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/visa-scaled.webp" alt="Visa">
-                        <img src="https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/mastercard.webp" alt="Mastercard">
+                        <img src="img/PaymentMethods/visa.webp" alt="Visa">
+                        <img src="img/PaymentMethods/mastercard.webp" alt="Mastercard">
                     </div>
                     <span class="method-name">Tarjeta</span>
                 </div>
                 <div class="method-btn" onclick="setPaymentMethod('zelle')" id="method-zelle">
-                    <img src="https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/zelle.webp" alt="Zelle">
+                    <img src="img/PaymentMethods/zelle.webp" alt="Zelle">
                     <span class="method-name">Zelle</span>
                 </div>
                 <div class="method-btn" onclick="setPaymentMethod('pago_movil')" id="method-pago_movil">
-                    <img src="https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/pagomovil.webp" alt="Pago Móvil" style="filter: invert(1);">
+                    <img src="img/PaymentMethods/pagomovil.webp" alt="Pago Móvil" style="filter: invert(1);">
                     <span class="method-name">P. Móvil</span>
                 </div>
                 <div class="method-btn" onclick="setPaymentMethod('binance')" id="method-binance">
-                    <img src="https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/binance-scaled.webp" alt="Binance">
+                    <img src="img/PaymentMethods/binance.webp" alt="Binance">
                     <span class="method-name">Binance</span>
                 </div>
                 <div class="method-btn" onclick="setPaymentMethod('paypal')" id="method-paypal">
-                    <img src="https://grupo2.miuni.kids/wp/wp-content/uploads/2026/07/paypal.webp" alt="PayPal">
+                    <img src="img/PaymentMethods/paypal.webp" alt="PayPal">
                     <span class="method-name">PayPal</span>
                 </div>
             </div>
@@ -258,6 +259,6 @@
     <!-- TOAST NOTIFICATION -->
     <div class="toast" id="paymentToast"></div>
 
-    <script src="./js/pasarela.js"></script>
+    <script type="module" src="./js/entries/checkout.js"></script>
 </body>
 </html>
